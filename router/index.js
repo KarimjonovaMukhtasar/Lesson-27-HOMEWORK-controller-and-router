@@ -1,5 +1,5 @@
 import {Router} from "express"
-import {PostRouter} from "./post.router.js"
+import PostRouter from "./post.router.js"
 
 const MainRouter = Router()
 
